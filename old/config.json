@@ -1,0 +1,5 @@
+{
+  "playerId": "player_001",
+  "displayId": "dsp_001",
+  "backend": "http://localhost:5000"
+}

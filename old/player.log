@@ -1,0 +1,20 @@
+=== PLAYER LOG START ===
+=== Avvio player.js ===
+Config caricata: {"playerId":"player_001","displayId":"dsp_001","backend":"http://localhost:5000"}
+Carico playlist da: http://localhost:5000/content/dsp_001/playlist.json?t=1766756366966
+ERRORE caricamento playlist: {}
+Backend offline, uso playlist locale
+Playlist vuota, ricarico...
+Carico playlist da: http://localhost:5000/content/dsp_001/playlist.json?t=1766756374377
+ERRORE caricamento playlist: {}
+Playlist vuota, ricarico...
+Carico playlist da: http://localhost:5000/content/dsp_001/playlist.json?t=1766756379369
+ERRORE caricamento playlist: {}
+Carico playlist da: http://localhost:5000/content/dsp_001/playlist.json?t=1766756381764
+ERRORE caricamento playlist: {}
+Playlist vuota, ricarico...
+Carico playlist da: http://localhost:5000/content/dsp_001/playlist.json?t=1766756387009
+Playlist vuota, ricarico...
+Carico playlist da: http://localhost:5000/content/dsp_001/playlist.json?t=1766756389366
+Carico playlist da: http://localhost:5000/content/dsp_001/playlist.json?t=1766756392105
+Playlist vuota, ricarico...
